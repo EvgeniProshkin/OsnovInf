@@ -1,0 +1,2 @@
+# OsnovInf
+information 
